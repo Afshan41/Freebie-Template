@@ -1,0 +1,134 @@
+@media screen and (max-width:1024px){
+   .hero-section{
+          flex-wrap: wrap;
+   }
+
+   .hero-image img{
+          width: 100%;
+   }
+
+   .hero-contain-main{
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+   }
+
+   .hero-links{
+          flex-direction: column;
+          justify-content: center;
+   }
+
+   .odio-section{
+          flex-direction: column;
+          justify-content: center;
+   }
+
+   .odio-image img{
+          width: 100%;
+   }
+
+   .odio-contain{
+          width: 100%;
+          text-align: center;
+     }
+     .odio-contain h6{
+          text-align: center;
+          width: 100%;
+          margin-block: 20px;
+     }
+
+     .integer-area{
+          flex-direction: column;
+          text-align: center;
+     }
+
+     .integer-contain{
+          width: 100%;
+     }
+
+     .cards-main{
+        flex-wrap: wrap;
+     }
+
+     .card{
+          width: 100%;
+     }
+
+     .card2,.card4{
+          transform: translateZ(50px);
+     }
+ 
+     .customers-area{
+          flex-direction: column;
+          text-align: center;
+          gap:10px;
+     }
+     
+     .customers-contain p{
+          width: 100%;
+     }
+
+     .cursus-main{
+          flex-direction: column;
+     }
+
+     .cursus-image img{
+          width: 100%;
+     }
+     
+     .cursus-contain{
+          width: 100%;
+          text-align: center;
+     }
+
+     .cursus-link{
+          flex-direction: column;
+          width: 100%
+     }
+
+     .phasellus-main{
+          flex-wrap: wrap;
+     }
+
+     .phasellus-contain{
+          width: 100%;
+     }
+
+     .question{
+          width: 100%;
+          padding: 30px;
+     }
+     
+     .footer-main{
+          flex-direction: column;
+     }
+
+     .footer-contain h3{
+          text-align: center;
+          width: 100%;
+     }
+}
+
+@media screen and (max-width:756px) {
+     .customers-image img{
+          width: 100%;
+     }
+}
+
+@media screen and (max-width:320px){
+     h1{
+          font-size: 2rem;
+     }
+
+     h2{
+          font-size: 1.5rem;
+     }
+
+     h3{
+          font-size: 1rem;
+     }
+
+     .hero-contain{
+          line-height: 40px;
+     }
+}
